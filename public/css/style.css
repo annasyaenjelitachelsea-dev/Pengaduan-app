@@ -1,0 +1,150 @@
+/* ===== THEME UTAMA ===== */
+body {
+    background-color: #e9f1df;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ===== CARD ===== */
+.card-custom {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 25px 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ===== JUDUL ===== */
+.card-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2f4f2f;
+    margin-bottom: 10px;
+}
+
+/* ===== BUTTON ===== */
+.btn-green {
+    background-color: #4f6f52;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: none;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: 500;
+}
+
+.btn-green:hover {
+    background-color: #3f5f42;
+}
+
+/* ===== LINK KEMBALI ===== */
+.link-back {
+    color: #4f6f52;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* ===== FORM ===== */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* ===== TABEL ===== */
+.table-custom {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-custom thead {
+    background-color: #4f6f52;
+    color: white;
+}
+
+.table-custom th,
+.table-custom td {
+    padding: 10px;
+    text-align: center;
+}
+
+.table-custom tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+/* ===== HALAMAN FORM PENGADUAN ===== */
+body {
+    background-color: #e9f1df;
+}
+
+/* rapikan area konten */
+body > h1,
+body > form,
+body > a {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* jadikan form seperti card */
+form {
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-top: 20px;
+}
+
+/* judul */
+h1 {
+    max-width: 800px;
+    margin: 30px auto 10px;
+    color: #2f4f2f;
+}
+
+/* link kembali */
+a {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #4f6f52;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* label */
+label {
+    font-weight: 600;
+    color: #2f4f2f;
+}
+
+/* input & textarea */
+input[type="text"],
+textarea,
+input[type="file"] {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+}
+
+/* tombol */
+button {
+    background-color: #4f6f52;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #3f5f42;
+}
+
